@@ -6,8 +6,7 @@ This repository showcases an end-to-end SQL data analytics project built in **T-
 ---
 
 ## 🗺️ Architecture
-<img width="1584" height="672" alt="2da" src="https://github.com/user-attachments/assets/f9e7af16-283f-432c-9b17-542e4adc94c1" />
-
+![Project Roadmap](docs/Project%20Roadmap.jpeg)
 The project has two parts, and the scripts follow them:
 
 - **Exploratory data analysis**, scripts `01` to `06`: you get to know the data, from the tables and dates to the big numbers and the top performers.
